@@ -1,0 +1,5 @@
+requests
+httpx
+orjson
+pydantic
+python-dotenv
