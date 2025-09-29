@@ -1,0 +1,639 @@
+{
+  "shodan_by_country": {
+    "": [
+      {
+        "indicator": "",
+        "port": "623",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "626",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "5985",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "2455",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "5560",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "8098",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "9000",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "7071",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "62078",
+        "organization": "",
+        "risk_score": 0
+      },
+      {
+        "indicator": "",
+        "port": "137",
+        "organization": "",
+        "risk_score": 0
+      }
+    ]
+  },
+  "abuseipdb_by_country": {
+    "LT": [
+      {
+        "indicator": "91.224.92.28",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "81.30.107.185",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "91.224.92.79",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "AU": [
+      {
+        "indicator": "170.64.207.74",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "US": [
+      {
+        "indicator": "143.110.137.94",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "172.212.200.29",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "143.198.239.107",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "206.168.34.137",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "152.53.80.20",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "IN": [
+      {
+        "indicator": "157.15.202.208",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "64.227.136.122",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "CN": [
+      {
+        "indicator": "218.4.156.254",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "117.72.52.28",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "14.103.133.186",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "222.186.13.133",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "182.43.16.222",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "115.190.74.101",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "223.241.247.214",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "103.24.230.17",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "14.103.86.183",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "27.45.146.119",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "RO": [
+      {
+        "indicator": "80.94.93.176",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "193.46.255.159",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "193.46.255.20",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "MX": [
+      {
+        "indicator": "201.147.83.82",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "189.178.87.2",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "RU": [
+      {
+        "indicator": "95.215.108.8",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "185.94.111.1",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "85.173.245.55",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "BR": [
+      {
+        "indicator": "200.225.246.102",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "PK": [
+      {
+        "indicator": "203.128.8.16",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "203.215.177.203",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "SA": [
+      {
+        "indicator": "8.213.41.158",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "JP": [
+      {
+        "indicator": "111.238.174.6",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "GB": [
+      {
+        "indicator": "78.153.140.222",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "HK": [
+      {
+        "indicator": "118.26.36.241",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "ID": [
+      {
+        "indicator": "103.23.198.49",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "103.174.115.91",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "CZ": [
+      {
+        "indicator": "91.227.235.28",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "SG": [
+      {
+        "indicator": "43.133.35.39",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "DE": [
+      {
+        "indicator": "178.27.89.123",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "NL": [
+      {
+        "indicator": "167.172.43.167",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      },
+      {
+        "indicator": "188.166.58.155",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "TH": [
+      {
+        "indicator": "58.82.128.4",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "MY": [
+      {
+        "indicator": "103.175.16.86",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "SE": [
+      {
+        "indicator": "5.44.203.210",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "CL": [
+      {
+        "indicator": "200.27.101.245",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "MN": [
+      {
+        "indicator": "103.119.92.117",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "FR": [
+      {
+        "indicator": "91.196.152.223",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ],
+    "KR": [
+      {
+        "indicator": "14.33.96.3",
+        "abuse_score": 100,
+        "total_reports": 0,
+        "isp": ""
+      }
+    ]
+  },
+  "combined_by_country": {
+    "": {
+      "shodan_count": 10,
+      "abuseipdb_count": 0,
+      "total_count": 10
+    },
+    "LT": {
+      "shodan_count": 0,
+      "abuseipdb_count": 3,
+      "total_count": 3
+    },
+    "AU": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "US": {
+      "shodan_count": 0,
+      "abuseipdb_count": 5,
+      "total_count": 5
+    },
+    "IN": {
+      "shodan_count": 0,
+      "abuseipdb_count": 2,
+      "total_count": 2
+    },
+    "CN": {
+      "shodan_count": 0,
+      "abuseipdb_count": 10,
+      "total_count": 10
+    },
+    "RO": {
+      "shodan_count": 0,
+      "abuseipdb_count": 3,
+      "total_count": 3
+    },
+    "MX": {
+      "shodan_count": 0,
+      "abuseipdb_count": 2,
+      "total_count": 2
+    },
+    "RU": {
+      "shodan_count": 0,
+      "abuseipdb_count": 3,
+      "total_count": 3
+    },
+    "BR": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "PK": {
+      "shodan_count": 0,
+      "abuseipdb_count": 2,
+      "total_count": 2
+    },
+    "SA": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "JP": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "GB": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "HK": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "ID": {
+      "shodan_count": 0,
+      "abuseipdb_count": 2,
+      "total_count": 2
+    },
+    "CZ": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "SG": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "DE": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "NL": {
+      "shodan_count": 0,
+      "abuseipdb_count": 2,
+      "total_count": 2
+    },
+    "TH": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "MY": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "SE": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "CL": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "MN": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "FR": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    },
+    "KR": {
+      "shodan_count": 0,
+      "abuseipdb_count": 1,
+      "total_count": 1
+    }
+  },
+  "top_countries_by_threats": [
+    [
+      "",
+      {
+        "shodan_count": 10,
+        "abuseipdb_count": 0,
+        "total_count": 10
+      }
+    ],
+    [
+      "CN",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 10,
+        "total_count": 10
+      }
+    ],
+    [
+      "US",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 5,
+        "total_count": 5
+      }
+    ],
+    [
+      "LT",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 3,
+        "total_count": 3
+      }
+    ],
+    [
+      "RO",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 3,
+        "total_count": 3
+      }
+    ],
+    [
+      "RU",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 3,
+        "total_count": 3
+      }
+    ],
+    [
+      "IN",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 2,
+        "total_count": 2
+      }
+    ],
+    [
+      "MX",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 2,
+        "total_count": 2
+      }
+    ],
+    [
+      "PK",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 2,
+        "total_count": 2
+      }
+    ],
+    [
+      "ID",
+      {
+        "shodan_count": 0,
+        "abuseipdb_count": 2,
+        "total_count": 2
+      }
+    ]
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "generated_at": "2025-09-29T14:16:29.824697",
+  "date_analyzed": "2025-09-29",
+  "overview": {
+    "total_high_risk_indicators": 50,
+    "total_medium_risk_indicators": 0,
+    "total_cross_referenced_threats": 0,
+    "top_countries": [
+      [
+        "",
+        {
+          "shodan_count": 10,
+          "abuseipdb_count": 0,
+          "total_count": 10
+        }
+      ],
+      [
+        "CN",
+        {
+          "shodan_count": 0,
+          "abuseipdb_count": 10,
+          "total_count": 10
+        }
+      ],
+      [
+        "US",
+        {
+          "shodan_count": 0,
+          "abuseipdb_count": 5,
+          "total_count": 5
+        }
+      ],
+      [
+        "LT",
+        {
+          "shodan_count": 0,
+          "abuseipdb_count": 3,
+          "total_count": 3
+        }
+      ],
+      [
+        "RO",
+        {
+          "shodan_count": 0,
+          "abuseipdb_count": 3,
+          "total_count": 3
+        }
+      ]
+    ],
+    "reputation_distribution": {
+      "malicious": 50,
+      "suspicious": 0,
+      "clean": 0,
+      "unknown": 10
+    }
+  },
+  "key_findings": [
+    "Found 50 high-risk indicators requiring immediate attention",
+    "Most threats originate from  (10 indicators)"
+  ]
+}

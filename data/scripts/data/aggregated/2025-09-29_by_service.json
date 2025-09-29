@@ -1,0 +1,252 @@
+{
+  "by_port": {
+    "623": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "626": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "5985": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "2455": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "5560": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "8098": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "9000": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "7071": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "62078": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ],
+    "137": [
+      {
+        "indicator": "",
+        "organization": "",
+        "country": "",
+        "risk_score": 0
+      }
+    ]
+  },
+  "by_organization": {
+    "": [
+      {
+        "indicator": "",
+        "port": "623",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "626",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "5985",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "2455",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "5560",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "8098",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "9000",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "7071",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "62078",
+        "country": ""
+      },
+      {
+        "indicator": "",
+        "port": "137",
+        "country": ""
+      }
+    ]
+  },
+  "service_statistics": {
+    "623": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "626": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "5985": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "2455": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "5560": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "8098": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "9000": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "7071": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "62078": {
+      "count": 1,
+      "unique_ip_count": 1
+    },
+    "137": {
+      "count": 1,
+      "unique_ip_count": 1
+    }
+  },
+  "top_ports": [
+    [
+      "623",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "626",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "5985",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "2455",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "5560",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "8098",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "9000",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "7071",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "62078",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ],
+    [
+      "137",
+      {
+        "count": 1,
+        "unique_ip_count": 1
+      }
+    ]
+  ]
+}

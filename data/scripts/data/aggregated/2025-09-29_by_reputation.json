@@ -1,0 +1,417 @@
+{
+  "score_distribution": {
+    "0-20": 0,
+    "21-40": 0,
+    "41-60": 0,
+    "61-80": 0,
+    "81-100": 50
+  },
+  "reputation_categories": {
+    "malicious": 50,
+    "suspicious": 0,
+    "clean": 0,
+    "unknown": 10
+  },
+  "high_confidence_threats": [
+    {
+      "indicator": "91.224.92.28",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "LT",
+      "total_reports": 0
+    },
+    {
+      "indicator": "170.64.207.74",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "AU",
+      "total_reports": 0
+    },
+    {
+      "indicator": "143.110.137.94",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "US",
+      "total_reports": 0
+    },
+    {
+      "indicator": "157.15.202.208",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "IN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "172.212.200.29",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "US",
+      "total_reports": 0
+    },
+    {
+      "indicator": "218.4.156.254",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "80.94.93.176",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "RO",
+      "total_reports": 0
+    },
+    {
+      "indicator": "117.72.52.28",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "201.147.83.82",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "MX",
+      "total_reports": 0
+    },
+    {
+      "indicator": "95.215.108.8",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "RU",
+      "total_reports": 0
+    },
+    {
+      "indicator": "200.225.246.102",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "BR",
+      "total_reports": 0
+    },
+    {
+      "indicator": "185.94.111.1",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "RU",
+      "total_reports": 0
+    },
+    {
+      "indicator": "14.103.133.186",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "203.128.8.16",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "PK",
+      "total_reports": 0
+    },
+    {
+      "indicator": "222.186.13.133",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "182.43.16.222",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "115.190.74.101",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "8.213.41.158",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "SA",
+      "total_reports": 0
+    },
+    {
+      "indicator": "223.241.247.214",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "64.227.136.122",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "IN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "143.198.239.107",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "US",
+      "total_reports": 0
+    },
+    {
+      "indicator": "111.238.174.6",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "JP",
+      "total_reports": 0
+    },
+    {
+      "indicator": "78.153.140.222",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "GB",
+      "total_reports": 0
+    },
+    {
+      "indicator": "118.26.36.241",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "HK",
+      "total_reports": 0
+    },
+    {
+      "indicator": "103.23.198.49",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "ID",
+      "total_reports": 0
+    },
+    {
+      "indicator": "81.30.107.185",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "LT",
+      "total_reports": 0
+    },
+    {
+      "indicator": "91.227.235.28",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CZ",
+      "total_reports": 0
+    },
+    {
+      "indicator": "103.24.230.17",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "43.133.35.39",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "SG",
+      "total_reports": 0
+    },
+    {
+      "indicator": "189.178.87.2",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "MX",
+      "total_reports": 0
+    },
+    {
+      "indicator": "103.174.115.91",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "ID",
+      "total_reports": 0
+    },
+    {
+      "indicator": "206.168.34.137",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "US",
+      "total_reports": 0
+    },
+    {
+      "indicator": "91.224.92.79",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "LT",
+      "total_reports": 0
+    },
+    {
+      "indicator": "178.27.89.123",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "DE",
+      "total_reports": 0
+    },
+    {
+      "indicator": "203.215.177.203",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "PK",
+      "total_reports": 0
+    },
+    {
+      "indicator": "85.173.245.55",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "RU",
+      "total_reports": 0
+    },
+    {
+      "indicator": "14.103.86.183",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "167.172.43.167",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "NL",
+      "total_reports": 0
+    },
+    {
+      "indicator": "58.82.128.4",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "TH",
+      "total_reports": 0
+    },
+    {
+      "indicator": "27.45.146.119",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "103.175.16.86",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "MY",
+      "total_reports": 0
+    },
+    {
+      "indicator": "193.46.255.159",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "RO",
+      "total_reports": 0
+    },
+    {
+      "indicator": "5.44.203.210",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "SE",
+      "total_reports": 0
+    },
+    {
+      "indicator": "200.27.101.245",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "CL",
+      "total_reports": 0
+    },
+    {
+      "indicator": "188.166.58.155",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "NL",
+      "total_reports": 0
+    },
+    {
+      "indicator": "103.119.92.117",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "MN",
+      "total_reports": 0
+    },
+    {
+      "indicator": "91.196.152.223",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "FR",
+      "total_reports": 0
+    },
+    {
+      "indicator": "193.46.255.20",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "RO",
+      "total_reports": 0
+    },
+    {
+      "indicator": "14.33.96.3",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "KR",
+      "total_reports": 0
+    },
+    {
+      "indicator": "152.53.80.20",
+      "source": "abuseipdb",
+      "risk_score": 100,
+      "reputation": "malicious",
+      "country": "US",
+      "total_reports": 0
+    }
+  ]
+}

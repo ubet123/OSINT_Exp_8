@@ -1,0 +1,492 @@
+{
+  "high_risk": [
+    {
+      "indicator": "91.224.92.28",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "LT"
+    },
+    {
+      "indicator": "170.64.207.74",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "AU"
+    },
+    {
+      "indicator": "143.110.137.94",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "US"
+    },
+    {
+      "indicator": "157.15.202.208",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "IN"
+    },
+    {
+      "indicator": "172.212.200.29",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "US"
+    },
+    {
+      "indicator": "218.4.156.254",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "80.94.93.176",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "RO"
+    },
+    {
+      "indicator": "117.72.52.28",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "201.147.83.82",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "MX"
+    },
+    {
+      "indicator": "95.215.108.8",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "RU"
+    },
+    {
+      "indicator": "200.225.246.102",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "BR"
+    },
+    {
+      "indicator": "185.94.111.1",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "RU"
+    },
+    {
+      "indicator": "14.103.133.186",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "203.128.8.16",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "PK"
+    },
+    {
+      "indicator": "222.186.13.133",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "182.43.16.222",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "115.190.74.101",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "8.213.41.158",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "SA"
+    },
+    {
+      "indicator": "223.241.247.214",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "64.227.136.122",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "IN"
+    },
+    {
+      "indicator": "143.198.239.107",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "US"
+    },
+    {
+      "indicator": "111.238.174.6",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "JP"
+    },
+    {
+      "indicator": "78.153.140.222",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "GB"
+    },
+    {
+      "indicator": "118.26.36.241",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "HK"
+    },
+    {
+      "indicator": "103.23.198.49",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "ID"
+    },
+    {
+      "indicator": "81.30.107.185",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "LT"
+    },
+    {
+      "indicator": "91.227.235.28",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CZ"
+    },
+    {
+      "indicator": "103.24.230.17",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "43.133.35.39",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "SG"
+    },
+    {
+      "indicator": "189.178.87.2",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "MX"
+    },
+    {
+      "indicator": "103.174.115.91",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "ID"
+    },
+    {
+      "indicator": "206.168.34.137",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "US"
+    },
+    {
+      "indicator": "91.224.92.79",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "LT"
+    },
+    {
+      "indicator": "178.27.89.123",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "DE"
+    },
+    {
+      "indicator": "203.215.177.203",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "PK"
+    },
+    {
+      "indicator": "85.173.245.55",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "RU"
+    },
+    {
+      "indicator": "14.103.86.183",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "167.172.43.167",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "NL"
+    },
+    {
+      "indicator": "58.82.128.4",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "TH"
+    },
+    {
+      "indicator": "27.45.146.119",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CN"
+    },
+    {
+      "indicator": "103.175.16.86",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "MY"
+    },
+    {
+      "indicator": "193.46.255.159",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "RO"
+    },
+    {
+      "indicator": "5.44.203.210",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "SE"
+    },
+    {
+      "indicator": "200.27.101.245",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "CL"
+    },
+    {
+      "indicator": "188.166.58.155",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "NL"
+    },
+    {
+      "indicator": "103.119.92.117",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "MN"
+    },
+    {
+      "indicator": "91.196.152.223",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "FR"
+    },
+    {
+      "indicator": "193.46.255.20",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "RO"
+    },
+    {
+      "indicator": "14.33.96.3",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "KR"
+    },
+    {
+      "indicator": "152.53.80.20",
+      "source": "abuseipdb",
+      "type": "ipv4",
+      "abuse_score": 100,
+      "total_reports": 0,
+      "country": "US"
+    }
+  ],
+  "medium_risk": [],
+  "low_risk": [],
+  "unknown_risk": [
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "623",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "626",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "5985",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "2455",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "5560",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "8098",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "9000",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "7071",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "62078",
+      "organization": "",
+      "reputation": "unknown"
+    },
+    {
+      "indicator": "",
+      "source": "shodan",
+      "type": "ipv4",
+      "port": "137",
+      "organization": "",
+      "reputation": "unknown"
+    }
+  ],
+  "high_risk_count": 50,
+  "medium_risk_count": 0,
+  "low_risk_count": 0,
+  "unknown_risk_count": 10
+}
