@@ -3,3 +3,6 @@ httpx
 orjson
 pydantic
 python-dotenv
+pyyaml>=6.0
+orjson>=3.8.0
+ratelimit>=2.2.1
