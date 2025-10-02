@@ -54,6 +54,8 @@ ALIENVAULT_OTX_KEY=your_otx_key_here
 ```text
 OSINT_Exp.8/
 ├── dashboard/                 # Web dashboard 
+│   ├── index.html             
+│   ├── dashboard.js          
 │   └── server.py             # Dashboard server
 ├── data/                     # Data storage directories
 │   ├── raw/                  # Raw collected data from APIs
@@ -66,8 +68,9 @@ OSINT_Exp.8/
 │   ├── normalize_*.py        # Data normalization scripts
 │   ├── enrich_*.py           # Data enrichment scripts
 │   ├── aggregate_data.py     # Data aggregation script
-│   ├── run_person_b.py       # Pipeline runner for APIs 5-8
-│   ├── run_person_c.py       # Pipeline runner for APIs 1-4
+│   ├── run_person_a.py       # Pipeline runner for APIs (Mitre Attack, Spamhaus, AlineVault OTX)
+│   ├── run_person_b.py       # Pipeline runner for APIs (CISA KEV, VirusTotal, GreyNoise)
+│   ├── run_person_c.py       # Pipeline runner for APIs (AbuseIPDB, Shodan)
 │   └── utils.py              # Common utility functions
 ├── .env                      # Environment variables (API keys)
 ├── requirements.txt          # Python dependencies
@@ -80,19 +83,25 @@ OSINT_Exp.8/
 
 ### Running the Threat Intelligence Pipeline
 
-1. **For APIs** (CISA KEV, VirusTotal, GreyNoise):
+1. **For APIs** (Mitre Attack, Spamhaus, AlineVault OTX):
+
+```bash
+
+python scripts/run_person_a.py
+```
+2. **For APIs** (CISA KEV, VirusTotal, GreyNoise):
 
 ```bash
 python scripts/run_person_b.py
 ```
 
-2. **For APIs** (AbuseIPDB, Shodan):
+3. **For APIs** (AbuseIPDB, Shodan):
 
 ```bash
-python scripts/run_person_c.py
+python scripts/run_person_c.py 
 ```
 
-3. **Run complete data aggregation**:
+4. **Run complete data aggregation**:
 
 ```bash
 python scripts/aggregate_data.py
@@ -105,7 +114,7 @@ cd dashboard
 python server.py
 ```
 
-Then open your browser and navigate to: **http://localhost:5000**
+Then open your browser and navigate to: **http://localhost:8000**
 
 ---
 
@@ -190,5 +199,5 @@ Detailed analysis for each threat intelligence source:
 
 - **API Rate Limiting**: Check your API quotas and adjust collection frequency
 - **Missing Data**: Verify all API keys are correctly set in `.env`
-- **Dashboard Not Loading**: Ensure all dependencies are installed and port 5000 is available
+- **Dashboard Not Loading**: Ensure all dependencies are installed and port 8000 is available
 - **Pipeline Errors**: Check individual API status and network connectivity
