@@ -83,25 +83,13 @@ OSINT_Exp.8/
 
 ### Running the Threat Intelligence Pipeline
 
-1. **For APIs** (Mitre Attack, Spamhaus, AlineVault OTX):
+1. **Start the pipeline**:
 
 ```bash
-
-python scripts/run_person_a.py
-```
-2. **For APIs** (CISA KEV, VirusTotal, GreyNoise):
-
-```bash
-python scripts/run_person_b.py
+python scripts/main.py
 ```
 
-3. **For APIs** (AbuseIPDB, Shodan):
-
-```bash
-python scripts/run_person_c.py 
-```
-
-4. **Run complete data aggregation**:
+2. **Run complete data aggregation**:
 
 ```bash
 python scripts/aggregate_data.py
