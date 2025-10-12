@@ -8,6 +8,8 @@ A comprehensive threat intelligence pipeline that collects, normalizes, enriches
 
 This project implements an end-to-end threat intelligence pipeline that automates the collection, processing, and analysis of security data from multiple reputable threat intelligence sources. The system provides security teams with prioritized, enriched threat indicators and a comprehensive dashboard for threat monitoring and analysis.
 
+## 🔴 Live Demo : https://osint-exp-8.vercel.app/
+
 ## 🛠️ Setup
 
 ### Prerequisites
